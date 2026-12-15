@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "9PV5JNS8R9.com.imranarif.atlasjournal",
+        "appIDs": ["9PV5JNS8R9.com.imranarif.atlasjournal"],
+        "paths": ["/j/*"],
+        "components": [{ "/": "/j/*", "comment": "J-ATLAS: /j/new, /j/record, /j/meeting" }]
+      }
+    ]
+  }
+}
